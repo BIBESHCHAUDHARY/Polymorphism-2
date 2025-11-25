@@ -1,0 +1,14 @@
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/Polymorphism 2.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/Polymorphism 2.AssemblyInfoInputs.cache
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/Polymorphism 2.AssemblyInfo.cs
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/Polymorphism 2.csproj.CoreCompileInputs.cache
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/bin/Debug/net9.0/Polymorphism 2
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/bin/Debug/net9.0/Polymorphism 2.deps.json
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/bin/Debug/net9.0/Polymorphism 2.runtimeconfig.json
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/bin/Debug/net9.0/Polymorphism 2.dll
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/bin/Debug/net9.0/Polymorphism 2.pdb
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/Polymorphism 2.dll
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/refint/Polymorphism 2.dll
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/Polymorphism 2.pdb
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/Polymorphism 2.genruntimeconfig.cache
+/Applications/23049215 Bibesh Chaudhar/Polymorphism 2/obj/Debug/net9.0/ref/Polymorphism 2.dll
